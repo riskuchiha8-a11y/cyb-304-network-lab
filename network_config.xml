@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<network_config version="2.1" last_updated="2025-03-01">
+
+  <device id="1">
+    <name>Firewall-01</name>
+    <type>Firewall</type>
+    <ip>10.0.0.1</ip>
+    <status>active</status>
+    <location>Main-DC</location>
+    <os_version>FortiOS 7.4</os_version>
+  </device>
+
+  <device id="2">
+    <name>Core-Switch-01</name>
+    <type>Switch</type>
+    <ip>10.0.0.2</ip>
+    <status>active</status>
+    <location>Main-DC</location>
+    <os_version>Cisco IOS 15.6</os_version>
+  </device>
+
+  <device id="3">
+    <name>Web-Server-01</name>
+    <type>Server</type>
+    <ip>10.0.0.5</ip>
+    <status>active</status>
+    <location>DMZ</location>
+    <os_version>Ubuntu 22.04 LTS</os_version>
+  </device>
+
+  <device id="4">
+    <name>DB-Server-01</name>
+    <type>Server</type>
+    <ip>10.0.0.7</ip>
+    <status>active</status>
+    <location>Internal</location>
+    <os_version>CentOS 8.5</os_version>
+  </device>
+
+  <device id="5">
+    <name>IDS-Sensor-01</name>
+    <type>IDS</type>
+    <ip>10.0.0.10</ip>
+    <status>active</status>
+    <location>Main-DC</location>
+    <os_version>Snort 3.1</os_version>
+  </device>
+
+  <device id="6">
+    <name>Backup-Router-02</name>
+    <type>Router</type>
+    <ip>10.0.0.3</ip>
+    <status>inactive</status>
+    <location>Secondary-DC</location>
+    <os_version>Cisco IOS 15.4</os_version>
+  </device>
+
+  <device id="7">
+    <name>Mail-Server-01</name>
+    <type>Server</type>
+    <ip>10.0.0.6</ip>
+    <status>active</status>
+    <location>DMZ</location>
+    <os_version>Ubuntu 20.04 LTS</os_version>
+  </device>
+
+  <device id="8">
+    <name>VPN-Gateway-01</name>
+    <type>VPN</type>
+    <ip>10.0.0.4</ip>
+    <status>active</status>
+    <location>Perimeter</location>
+    <os_version>OpenVPN 2.6</os_version>
+  </device>
+
+</network_config>

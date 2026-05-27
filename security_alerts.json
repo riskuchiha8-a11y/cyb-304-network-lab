@@ -1,0 +1,84 @@
+{
+  "alerts": [
+    {
+      "id": 1,
+      "type": "BRUTE_FORCE",
+      "severity": "HIGH",
+      "source_ip": "192.168.1.100",
+      "target": "10.0.0.5",
+      "timestamp": "2025-03-01 08:30:00",
+      "attempts": 54,
+      "resolved": false
+    },
+    {
+      "id": 2,
+      "type": "PORT_SCAN",
+      "severity": "MEDIUM",
+      "source_ip": "172.16.0.55",
+      "target": "10.0.0.0/24",
+      "timestamp": "2025-03-01 09:15:22",
+      "attempts": 1024,
+      "resolved": true
+    },
+    {
+      "id": 3,
+      "type": "SQL_INJECTION",
+      "severity": "CRITICAL",
+      "source_ip": "203.0.113.42",
+      "target": "10.0.0.7:3306",
+      "timestamp": "2025-03-01 10:05:47",
+      "attempts": 3,
+      "resolved": false
+    },
+    {
+      "id": 4,
+      "type": "UNAUTHORIZED_ACCESS",
+      "severity": "HIGH",
+      "source_ip": "10.0.0.55",
+      "target": "192.168.1.10:22",
+      "timestamp": "2025-03-01 10:45:11",
+      "attempts": 12,
+      "resolved": false
+    },
+    {
+      "id": 5,
+      "type": "MALWARE_DETECTED",
+      "severity": "CRITICAL",
+      "source_ip": "192.168.1.77",
+      "target": "internal-network",
+      "timestamp": "2025-03-01 11:00:33",
+      "attempts": 1,
+      "resolved": true
+    },
+    {
+      "id": 6,
+      "type": "DDOS",
+      "severity": "HIGH",
+      "source_ip": "0.0.0.0",
+      "target": "10.0.0.1",
+      "timestamp": "2025-03-01 11:30:00",
+      "attempts": 50000,
+      "resolved": false
+    },
+    {
+      "id": 7,
+      "type": "PHISHING_ATTEMPT",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.10",
+      "target": "mail-server",
+      "timestamp": "2025-03-01 12:10:05",
+      "attempts": 8,
+      "resolved": true
+    },
+    {
+      "id": 8,
+      "type": "FTP_INTRUSION",
+      "severity": "MEDIUM",
+      "source_ip": "192.168.1.20",
+      "target": "10.0.0.8:21",
+      "timestamp": "2025-03-01 12:55:18",
+      "attempts": 7,
+      "resolved": false
+    }
+  ]
+}
